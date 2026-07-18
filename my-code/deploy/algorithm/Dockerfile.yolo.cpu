@@ -1,0 +1,16 @@
+FROM deploy-algorithm:latest
+
+USER root
+WORKDIR /app
+
+# CPU-only YOLO runtime for low-memory servers. Install torch from the
+# PyTorch CPU wheel index first so CUDA wheels are not pulled in.
+RUN uv pip install --python /app/.venv/bin/python --index-url https://download.pytorch.org/whl/cpu torch torchvision \
+    && uv pip install --python /app/.venv/bin/python opencv-python ultralytics
+
+COPY algorithm ./algorithm
+RUN chown -R appuser:appuser /app/algorithm /app/.venv
+
+USER appuser
+EXPOSE 8001
+CMD ["uvicorn", "algorithm.polo:app", "--host", "0.0.0.0", "--port", "8001"]

@@ -1,0 +1,282 @@
+The current data set is supplementary to the following publication that will be submitted to Earth
+System Science Dataset.
+A data set of tracer concentrations and meteorological observations from the
+Bolzano Tracer EXperiment (BTEX) to characterize pollutant dispersion
+processes in a mountain valley
+Marco Falocchi(1,2), Werner Tirler(3), Lorenzo Giovannini(1), Elena Tomasi(4),
+Gianluca Antonacci(4), Dino Zardi (1,2)
+(1) Atmospheric Physics Group, Department of Civil Environmental and Mechanical Engineering, University of Trento,
+Trento (Italy)
+(2) C3A – Center Agriculture Food Environment, University of Trento, Trento (Italy)
+(3) Eco–Research srl, Via Negrelli 13, 39100 Bolzano (Italy)
+(4) CISMA S.r.l., Via Volta 13/A, 39100 Bolzano (Italy)
+Preliminary abstract. The paper describes the data set of concentrations and related meteorological
+measurements collected during the ﬁeld campaign of the Bolzano Tracer EXperiment (BTEX). The
+experiment was performed to characterize the dispersion of pollutants emitted by a waste incinerator
+in the basin of the city of Bolzano in the Alps. As part of the experiment two controlled releases of a
+passive gas tracer (sulfur hexaﬂuoride, SF 6) were performed through the stack of the incinerator on 14
+February 2017 at two diﬀerent times, starting respectively at 7:00 and 12:45. Samples of ambient air
+were collected at target sites by means of vacuum–ﬁlled glass bottles and plastic bags, and later analysed
+using a mass spectrometer (detectability limit 30 ppt). Meteorological conditions were monitored by
+means of a network of 15 ground weather stations, 1 temperature proﬁler, 1 SODAR and 1 Doppler
+Wind–LIDAR.
+The data set represents one of the few examples available in the literature concerning dispersion
+processes in a typical mountain valley environment and provides a useful benchmark for testing and
+calibration of dispersion models in such a complex terrain.
+Preliminary citation: Falocchi, M., Tirler, W., Giovannini, L., Tomasi, E., Antonacci, G., & Zardi,
+D., (2018) A data set of tracer concentrations and meteorological observations from the Bolzano Tracer
+EXperiment (BTEX) to characterize pollutant dispersion processes in a mountain valley. Earth System
+Science Data.
+1
+1 SF 6 releases and ground concentration
+As part of a research project for the assessment of the dispersion of pollutants from the local incinerator,
+the Bolzano Tracer EXperiment (hereafter BTEX) was carried out on 2017-02-14 by performing a
+controlled release of a passive and inert gas tracer (SF 6) into the stack of the incinerator. In particular,
+two controlled releases were performed: one in the morning (under stable atmospheric conditions and
+light northerly winds) and one in afternoon (under weak unstable conditions and light southerly winds).
+The releases were performed with the plant working under operative conditions, by injecting the gas
+tracer at the basis of the chimney, upwind to the ventilation system, in order to obtain a homogeneous
+mixing between the tracer and the emissions. Moreover, a mass spectrometer installed in line before
+the chimney exit monitored in real–time the concentration of the tracer, thus ensuring a steady release.
+At each release, samples of ambient air were collected at selected points in the area surrounding the
+plant by means of vacuum–ﬁlled glass bottles and plastic bags. Tracer concentration in each sample was
+measured in the laboratories of Eco–Research s.r.l. by means a mass–spectrometer with a detectability
+limit of 30 ppt.
+Table 1 reports, for each release, the timing (start, end and duration), the mass of the released
+tracer and the number of points where the ground concentrations were measured. Table 2, instead,
+provides for each release the coordinates of the sampling points and the collected samples.
+The ground concentrations are listed in the ﬁle BTEX SF6.dat, which is structured as reported in
+Tab. 3.
+2 Incinerator data
+The text ﬁle BTEX Incinerator.dat contains information concerning the incinerator and its working
+conditions, i.e. the coordinates and the height of the stack, along with the discharge and temperature
+of the emissions. The data set covers a period of 24 h, from 2017-02-14 00:00 [UTC+1] to 2017-02-
+15 00:00 [UTC+1], with a time resolution of 30 min. In particular, each row in the ﬁle provides the
+30 min–average of the corresponding quantity, and the time–stamp refers to the end of the averaging
+period.
+The data provided in the data set were collected from the daily reports of the incinerator, that can
+also be freely downloaded from the web page of the company operating the plant, eco center S.p.A.:
+https://www.eco-center.it/it/attivita-servizi/ambiente/impianti/impianto-di-termovalorizzazione/
+reports/reports-giornalieri-795.html.
+2
+3 Meteorological data set
+The meteorological data set contains data collected by:
+• 15 ground weather stations, operated by the Hydrographic Oﬃce of the Autonomous Province of Bolzano;
+• 1 temperature proﬁler, operated by the Environmental Protection Agency of the Autonomous Province of
+Bolzano;
+• 1 SODAR installed by the Atmospheric Physics Group of the University of Trento during BTEX;
+• 1 Doppler Wind-LIDAR operated by the Atmospheric Physics Group of the University of Trento during
+BTEX.
+The meteorological data set covers a period of 48 h, from 2017-02-13 00:00:00 UTC+1 to 2017-02-15 00:00:00
+UTC+1.
+3.1 Ground weather stations
+The 15 ground weather stations contributing to the meteorological data set are listed in Table 5, along with
+their identiﬁcation label, coordinates, altitude and available measurements (x). Data are stored into the text ﬁle
+BTEX GroudWeatherStations.dat; 10 min averages are provided, and the time–stamp refers to the end of the
+averaging period. In the ﬁle, the data are structured as reported in Tab. 6.
+Data collected by the ground weather stations can be also freely downloaded from the open data web–service
+of the Autonomous Province of Bolzano ( http://dati.retecivica.bz.it/it/group/weather).
+3.2 Temperature proﬁles
+Temperature proﬁles were measured by means of a MTP–5HE passive microwave radiometer, manifactured by
+Attex (Russia). The MTP–5HE is installed in the airﬁeld of Bolzano (46 .459843 N, 11.323169 E, 238 m ASL) on
+the roof of a building 12 m high. The device was operated so as to provide every 10 min the vertical proﬁle of
+the temperature with a maximum range of 1000 m and with a vertical resolution of 50 m.
+The temperature proﬁles are stored in the text ﬁle BTEX TemperatureProﬁler.datas reported in Tab. 7.
+Temperature proﬁles are provided by the Physical Chemistry Laboratory of the Environmental Protec-
+tion Agency of the Autonomous Province of Bolzano ( http://www.provincia.bz.it/it/contatti.asp?orga_
+orgaid=882).
+3.3 Wind proﬁles from SODAR
+During BTEX a MFAS mini–SODAR (manufactured by Scintec, Germany) was installed on the roof of the
+incinerator of Bolzano (46 .468463 N, 11.308782 E, 245 m ASL) at 40 m AGL. In particular, the SODAR was
+installed close to the chimney of the incinerator, in order to monitor the wind ﬁeld at the outlet of the stack,
+where emissions are released into the atmosphere. The SODAR investigated an atmospheric layer 400 m–deep
+along 38 10 m–spaced vertical levels. Indeed, the lowest datum is provided at 30 m above the antenna, i.e.
+3
+70 m AGL and 315 m ASL, whereas the highest one is provided at 400 m above the antenna, i.e. 685 m ASL.
+Actually, at each vertical level, the SODAR provides a measure averaged over an atmospheric layer 30 m–thick
+and centered at the elevation of the level.
+Raw data were processed by means of the software APRun, provided by Scintec, in order to obtain the
+vertical proﬁles of:
+1. mean wind quantities, i.e. wind speed components, wind intensity, wind direction;
+2. standard deviations of the wind speed components;
+3. back scatter.
+Due to the environmental noise aﬀecting the site, raw data were processed and averaged over a time–window
+of 30 min, in order to obtain reliable proﬁles of the above quantities. The time–stamp refers to the end of the
+averaging period.
+The processed data are provided in the text ﬁle BTEX SODAR.dat, which is structured as detailed in Tab.
+8.
+3.4 Wind proﬁles from Doppler Wind–LIDAR
+During BTEX a Doppler Wind–LIDAR (WindCube 100S, manufactured by Leosphere, France) was installed in
+the Bolzano basin (46 .498192 N, 11.364963 E, 267 m ASL) on the roof of a public building at 18 m AGL. The
+Wind–LIDAR provided every 5 s the vertical proﬁles of the wind speed components, measured by means of the
+Doppler Beam Swinging (DBS) technique. In particular, each proﬁle is composed of 110 vertical levels, one every
+10 m, from 50 m above the Wind–LIDAR (i.e. 335 m ASL) to 1100 m (i.e. 1385 m ASL).
+Data from the Wind–LIDAR are stored in the text ﬁle BTEX WindLIDAR.dat as described in Tab. 9. In
+addition to the vertical proﬁles of the wind speed components, the Wind–LIDAR also provided the Carrier–to–
+Noise Ratio proﬁle, corresponding to the ratio of the power of the received signal to the noise power.
+4
+T able 1: Gas tracer releases.
+Release Start time End time Duration Tracer mass Sampling points
+[UTC+1] [UTC+1] [h] [kg]
+1 07:00 08:00 1 150 14
+2 12:45 14:15 1.5 450 14
+T able 2: Geographical coordinates of the sampling points (SP) along with the number of collected samples and
+recipients (VB: vacuum–ﬁlled glass bottle; PB: plastic bag) for each tracer release of BTEX. The ﬁrst letter of
+the ID indicates the release (M: morning, A: afternoon).
+ID Latitude Longitude Altitude Number of samples
+[N] [E] [m ASL] Total VB PB
+Morning (M)
+MSP01 46.486549 11.326296 248 1 1 -
+MSP02 46.480285 11.314884 250 2 2 -
+MSP03 46.463056 11.312500 238 2 2 -
+MSP04 46.480349 11.329516 249 2 2 -
+MSP05 46.444882 11.333913 232 1 1 -
+MSP06 46.433010 11.339308 320 1 1 -
+MSP07 46.406284 11.316340 228 1 1 -
+MSP08 46.457067 11.321645 236 2 2 -
+MSP09 46.475067 11.306559 358 3 3 -
+MSP10 46.463350 11.298330 413 2 2 -
+MSP11 46.467538 11.322192 240 3 3 -
+MSP12 46.497682 11.304265 242 4 1 3
+MSP13 46.501740 11.347800 275 4 1 3
+MSP14 46.471568 11.333242 263 3 3 -
+Afternoon (A)
+ASP01 46.486352 11.326479 246 2 2 -
+ASP02 46.480285 11.314884 250 2 2 -
+ASP03 46.463056 11.312500 238 1 1 -
+ASP04 46.491111 11.311947 247 2 2 -
+ASP05 46.444882 11.333913 232 1 1 -
+ASP06 46.433010 11.339308 320 1 1 -
+ASP07 46.493473 11.290800 242 1 1 -
+ASP08 46.475067 11.306559 358 3 3 -
+ASP09 46.475487 11.319073 245 2 2 -
+ASP10 46.497967 11.364967 286 5 5 -
+ASP11 46.497682 11.304265 242 10 2 8
+ASP12 46.501740 11.347800 275 10 3 7
+ASP13 46.492065 11.337281 254 8 2 6
+ASP14 46.471568 11.333242 263 5 - 5
+5
+T able 3: Ground concentrations of the gas tracer (SF 6) measured in the samples of ambient air in each of
+the sampling points during BTEX. Missing values indicate concentrations < 30 ppt, i.e. the sensitivity of the
+mass–spectrometer adopted for the laboratory analyses. Structure of the ﬁle: BTEX SF6.dat
+Column Symbol Unit Description
+1 ID [-] Identiﬁcation of the sampling point (SP). The ﬁrst letter of the ID identiﬁes
+the release performed during BTEX (M: morning, A: afternoon).
+2 Lat. [ ◦N] Latitude of the sampling point.
+3 Lon. [ ◦E] Longitude of the sampling point.
+4 Alt. [m ASL] Altitude above sea level of the sampling point.
+5 SamplingStart [UTC+1] Start of the sampling: date and time in the format yyyy-mm-ddthh:mm:ss.
+6 SamplingEnd [UTC+1] End of the sampling: date and time in the format yyyy-mm-ddthh:mm:ss.
+7 Duration [min] Sampling duration.
+8 SF6 [ppt] Concentration of the gas tracer (SF6) in the sample of ambient air.
+9 Method [-] Technology adopted to collect the sample of ambient air: vacuum–ﬁlled glass
+bottle (VB) or plastic bag (PB).
+T able 4: Incinerator data. Structure of the ﬁle: BTEX Incinerator.dat
+Column Symbol Unit Description
+1 Lat. [ ◦N] Latitude of the chimney of the incinerator.
+2 Lon. [ ◦E] Longitude of the chimney of the incinerator.
+3 Alt. [m ASL] Altitude above sea level of the mouth of the chimney.
+4 DataTime [UTC+1] Date and time of the observation in the format yyyy-mm-ddthh:mm:ss.
+5 Q [Nm 3 h−1] Discharge of the released smokes.
+6 ID Q [-] Reliability of the observed discharges (100% means high reliability).
+7 T [ ◦ C] Temperature of the released smokes.
+8 ID T [-] Reliability of the observed temperatures (100% means high reliability).
+T able 5: Ground weather stations contributing to the data set along with their coordinates, altitude and
+measurements: (1) Air temperature (LT) [ ◦C]; (2) Relative humidity (LF) [%]; (3) Rain (N) [mm]; (4) Reduced
+atmospheric pressure (LDRED) [hPa]; (5) Wind direction (WR) [◦N]; (6) Wind intensity (WG) [m s−1]; (7) Wind
+gust (WGBOE) [m s−1]; (8) Global radiation (GS) [W m −2]; (9) Sunshine duration (SD) [s].
+Station Coordinates Altitude Sensors
+Site ID lat. [N] lon. [E] [m ASL] 1 2 3 4 5 6 7 8 9
+salorno 88820MS 46.2402 11.1865 212 x x x x x x x x x
+ora 86900MS 46.3469 11.3050 250 x x x x x x
+laimburg 86600MS 46.3825 11.2887 224 x x x x x x x x x
+bronzolo 85700MS 46.4065 11.3111 226 x x x x x x x x x
+nova ponente 85120MS 46.4205 11.4269 1470 x x x x x x x x x
+nova levante 78305MS 46.4289 11.5366 1128 x x x x x x
+caldaro 89190MS 46.4423 11.2525 495 x x x x x x x x x
+bolzano ospedale 83200MS 46.4977 11.3128 254 x x x x x x x x x
+fi´e allo sciliar 75600MS 46.5134 11.5060 840 x x x x x x x x x
+san genesio 82910MS 46.5304 11.3319 970 x x x x x x x x x
+gargazzone 27100MS 46.5767 11.2008 290 x x x x x x x x x
+barbiano colma 74900MS 46.5951 11.5291 490 x x x x x x x x x
+corno renon 82500WS 46.6156 11.4604 2260 x x x x x
+sarentino 82200MS 46.6406 11.3551 970 x x x x x x x x x
+merano 23200MS 46.6880 11.1366 330 x x x x x x x x x
+6
+T able 6: Ground weather stations data. Structure of the ﬁle: BTEX GroudWeatherStations.dat
+Column Symbol Unit Description
+1 ID [-] Label used to identify the station, also reported in Tab. 5.
+2 Lat. [ ◦N] Latitude of the ground weather station.
+3 Lon. [ ◦E] Longitude of the ground weather station.
+4 Alt. [m ASL] Altitude above sea level of the ground weather station.
+5 DataTime [UTC+1] Date and time (format yyyy-mm-ddthh:mm:ss) referred to the end of the averag-
+ing period.
+6 LT [ ◦C] Air temperature measured at 2 m AGL.
+7 LF [%] Relative humidity.
+8 N [mm] Rain is measured by the network of ground weather stations every 5 min. Data
+stored into the ﬁle are the cumulative water depth fallen within 10 min. In this
+way, all the meteorological quantities measured by the ground weather stations
+have the same time resolution.
+9 LD [hPa] Atmospheric pressure
+10 WR [ ◦N] Wind direction at 10 m AGL.
+11 WD [m s −1] Wind intensity at 10 m AGL.
+12 WGBOE [m s −1] Wind gust.
+13 GS [W m −2] Global solar radiation.
+13 SD [s] Sunshine duration.
+T able 7: Temperature proﬁler (MTP–5HE) data. Structure of the ﬁle: BTEX TemperatureProﬁler.dat
+Column Symbol Unit Description
+1 Lat. [ ◦N] Latitude of the temperature proﬁler MTP–5HE.
+2 Lon. [ ◦E] Longitude of the temperature proﬁler MTP–5HE.
+3 DataTime [UTC+1] Date and time of the observation in the format yyyy-mm-ddthh:mm:ss.
+4-24 T@#### [ ◦C] These 21 columns provide the air temperature (T) measured by the MTP–5HE at
+the diﬀerent elevations (@####), from 250 m ASL to 1250 m ASL with a spatial
+resolution of 50 m. Therefore, Column 4 contains the air temperature measured
+at 250 m ASL, i.e. at the elevation of the device, Column 5 contains the air
+temperature measured at 300 m ASL, Column 6 the one at 350 m ASL and so on
+up to the last level at 1250 m ASL.
+7
+T able 8: SODAR data. Structure of the ﬁle: BTEX SODAR.dat
+Column Symbol Unit Description
+1 Lat. [ ◦N] Latitude of the SODAR.
+2 Lon. [ ◦E] Longitude of the SODAR.
+3 DataTime [UTC+1] Date and time of the observation in the format yyyy-mm-ddthh:mm:ss.
+4 Alt. [m ASL] Altitude of the investigated level.
+5 Speed [m s −1] Vertical proﬁle of the wind intensity.
+6 Dir. [ ◦N] Vertical proﬁle of the wind direction.
+7 U [m s −1] Vertical proﬁle of the horizontal wind speed component u positive Eastward.
+8 V [m s −1] Vertical proﬁle of the horizontal wind speed component v positive Northward.
+9 W [m s −1] Vertical proﬁle of the vertical wind speed component w positive upward.
+10 U[QQC] [-] Control quality class for wind u (see below).
+11 V[QQC] [-] Control quality class for wind v (see below).
+12 W[QQC] [-] Control quality class for wind w (see below).
+13 sigU [m s −1] Vertical proﬁle of the standard deviation for the horizontal wind speed component
+u positive Eastward.
+14 sigV [m s −1] Vertical proﬁle of the standard deviation for the horizontal wind speed component
+v positive Northward.
+15 sigW [m s −1] Vertical proﬁle of the standard deviation for the vertical wind speed component w
+positive upward.
+16 bck raw [-] Total intensity of the received signal.
+17 bck [-] Total intensity of the received signal, ﬁltered and range–normalized.
+17 error [-] 0: no error; 256: ground clutter contamination of horizontal wind detected and
+removed.
+Control quality classes
+0 No data measured or algorithm is unable to determine data.
+1 Low cumulative signiﬁcance and low signiﬁcance density.
+2 Low signiﬁcance density.
+3 Low cumulative signiﬁcance.
+4 Consistency check not applicable because of invalid other wind component.
+5 Consistency check failed.
+10 High conﬁdent data. All quality control checks passed.
+11 Very high conﬁdent data. All quality control checks passed and any thresholds
+signiﬁcantly exceeded.
+T able 9: Doppler Wind–LIDAR data. Structure of the ﬁle: BTEX WindLidar.dat
+Column Symbol Unit Description
+1 Lat. [ ◦N] Latitude of the Doppler Wind–LIDAR.
+2 Lon. [ ◦E] Longitude of the Doppler Wind–LIDAR.
+3 DataTime [UTC+1] Date and time of the observation in the format yyyy-mm-ddthh:mm:ss.
+4 Alt. [m ASL] Altitude of the investigated level.
+5 u [m s −1] Vertical proﬁle of the horizontal wind speed component u positive Eastward.
+6 v [m s −1] Vertical proﬁle of the horizontal wind speed component v positive Northward.
+7 w [m s −1] Vertical proﬁle of the vertical wind speed component w positive upward.
+8 CNR [dB] Vertical proﬁle of the Carrier to Noise Ratio.
+8

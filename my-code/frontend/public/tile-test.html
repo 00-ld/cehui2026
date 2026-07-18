@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Tianditu Tile Test</title>
+<style>
+  body { margin: 0; background: #1a2e1e; }
+  canvas { display: block; }
+  #log { position: fixed; top: 0; right: 0; width: 400px; height: 100vh; background: rgba(0,0,0,0.8); color: #0f0; font: 11px monospace; padding: 8px; overflow: auto; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1587" height="947"></canvas>
+<div id="log"></div>
+<script type="module">
+  const logEl = document.getElementById('log')
+  const log = (...a) => { logEl.innerHTML += a.join(' ') + '<br/>'; console.log(...a) }
+  window.__log = log
+  try {
+    log('start import')
+    const mod = await import('/src/utils/tiandituTile.js')
+    log('imported keys:', Object.keys(mod))
+    const { drawTiandituTiles, isTiandituEnabled, setTileReadyCallback } = mod
+    log('isTiandituEnabled:', isTiandituEnabled())
+    const canvas = document.getElementById('c')
+    const ctx = canvas.getContext('2d')
+    let drawCount = 0
+    const draw = () => {
+      drawCount++
+      ctx.fillStyle = '#070921'
+      ctx.fillRect(0, 0, canvas.width, canvas.height)
+      const drew = drawTiandituTiles(ctx, { scale: 1, mapRect: { x: 0, y: 0, w: 1587.2, h: 947.2 } })
+      log(`draw #${drawCount} drew=${drew}`)
+    }
+    setTileReadyCallback(() => { log('tile ready cb, redraw'); draw() })
+    draw()
+    setTimeout(() => log('after 8s drawCount=', drawCount), 8000)
+  } catch (e) {
+    log('ERROR:', e.message, e.stack)
+  }
+</script>
+</body>
+</html>

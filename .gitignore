@@ -1,0 +1,27 @@
+# ===== 大文件：已从 git 历史移除，本地保留 =====
+# 视频（整个目录，均为大体积 mp4）
+视频/
+
+# 大体积压缩包
+成果.zip
+
+# 大体积 PPT/PPS（保留 ppt/*.png / *.pdf 等小文件）
+ppt/*.pptx
+ppt/*.ppsx
+成果/*.pptx
+成果/*.ppsx
+
+# Office 临时锁文件
+**/~$*
+
+# ===== 通用 =====
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.env
+.idea/
+.vscode/

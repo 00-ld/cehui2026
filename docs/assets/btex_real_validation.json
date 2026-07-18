@@ -1,0 +1,190 @@
+{
+  "dataset": "BTEX real SF6 field tracer experiment",
+  "source": "https://doi.org/10.1594/PANGAEA.898761",
+  "paper": "https://doi.org/10.5194/essd-12-277-2020",
+  "rows": 65,
+  "featureNames": [
+    "base_log1p_pptv",
+    "along_wind_scaled",
+    "cross_wind_scaled",
+    "log_distance_scaled",
+    "wind_speed_scaled",
+    "time_since_release_scaled",
+    "sample_duration_scaled",
+    "source_rate_scaled",
+    "release_duration_scaled",
+    "smoke_discharge_scaled",
+    "smoke_temp_scaled",
+    "air_temp_scaled",
+    "humidity_scaled",
+    "pressure_scaled"
+  ],
+  "releaseFacts": [
+    {
+      "releaseId": "btex_afternoon_2017_02_14",
+      "releaseStart": "2017-02-14T12:45",
+      "releaseEnd": "2017-02-14T14:15",
+      "durationH": 1.5,
+      "tracerMassKg": 450.0,
+      "sourceRateGS": 83.33333333333333,
+      "usableConcentrationRows": 51
+    },
+    {
+      "releaseId": "btex_morning_2017_02_14",
+      "releaseStart": "2017-02-14T07:00",
+      "releaseEnd": "2017-02-14T08:00",
+      "durationH": 1.0,
+      "tracerMassKg": 150.0,
+      "sourceRateGS": 41.66666666666666,
+      "usableConcentrationRows": 14
+    }
+  ],
+  "acceptance": {
+    "concentrationCalibrationEvidence": "limited-small-sample",
+    "sourceLocalizationThresholdM": 500.0,
+    "sourceLocalizationPassed500m": false,
+    "overallRealSourceTracingPassed": false,
+    "decision": "fail"
+  },
+  "validation": {
+    "groupHoldoutByRelease": [
+      {
+        "releaseId": "btex_afternoon_2017_02_14",
+        "trainRows": 14,
+        "validationRows": 51,
+        "calibrated": {
+          "rmseLogPptv": 4.533118969591465,
+          "maeLogPptv": 3.3396274996738806,
+          "medianAbsLogPptv": 3.229585647583008,
+          "biasLogPptv": 2.4902862754522586,
+          "fac2": 0.3333333333333333,
+          "fac5": 0.37254901960784315,
+          "pearsonLog": 0.13493802197496135,
+          "spearmanLog": 0.20461538461538462
+        },
+        "deepSurrogateOnly": {
+          "rmseLogPptv": 4.543820524956264,
+          "maeLogPptv": 3.706543100046503,
+          "medianAbsLogPptv": 4.653493404388428,
+          "biasLogPptv": -2.5097136968985256,
+          "fac2": 0.19607843137254902,
+          "fac5": 0.35294117647058826,
+          "pearsonLog": 0.13493803154057754,
+          "spearmanLog": 0.22904977375565613
+        }
+      },
+      {
+        "releaseId": "btex_morning_2017_02_14",
+        "trainRows": 51,
+        "validationRows": 14,
+        "calibrated": {
+          "rmseLogPptv": 3.079944684355006,
+          "maeLogPptv": 1.7350849083491735,
+          "medianAbsLogPptv": 0.9212756156921387,
+          "biasLogPptv": 0.5347479752131871,
+          "fac2": 0.2857142857142857,
+          "fac5": 0.7142857142857143,
+          "pearsonLog": -0.1348682642417172,
+          "spearmanLog": 0.0989010989010989
+        },
+        "deepSurrogateOnly": {
+          "rmseLogPptv": 5.398016256603419,
+          "maeLogPptv": 5.247263874326434,
+          "medianAbsLogPptv": 5.587773084640503,
+          "biasLogPptv": -4.465252024786813,
+          "fac2": 0.0,
+          "fac5": 0.0,
+          "pearsonLog": -0.1348682642417172,
+          "spearmanLog": 0.0989010989010989
+        }
+      }
+    ],
+    "inSampleCalibrationUpperBound": {
+      "rmseLogPptv": 1.2642067942008435,
+      "maeLogPptv": 0.7933758809016301,
+      "medianAbsLogPptv": 0.29769420623779297,
+      "biasLogPptv": -0.4122771336482121,
+      "fac2": 0.6307692307692307,
+      "fac5": 0.8,
+      "pearsonLog": 0.5262319799148092,
+      "spearmanLog": 0.5734265734265733
+    },
+    "deepSurrogateOnlyAllRows": {
+      "rmseLogPptv": 4.740823794375292,
+      "maeLogPptv": 4.038390651429872,
+      "medianAbsLogPptv": 4.718894958496094,
+      "biasLogPptv": -2.930906567520618,
+      "fac2": 0.15384615384615385,
+      "fac5": 0.27692307692307694,
+      "pearsonLog": 0.13962643983641074,
+      "spearmanLog": 0.24680944055944057
+    },
+    "sourceLocalization": [
+      {
+        "releaseId": "btex_afternoon_2017_02_14",
+        "rows": 51,
+        "knownSource": {
+          "xEastM": 0.0,
+          "yNorthM": 0.0
+        },
+        "estimates": {
+          "deepSurrogateOnly": {
+            "loss": 15.853083610534668,
+            "xEastM": -2071.799590460375,
+            "yNorthM": -1280.0255817702714,
+            "horizontalErrorM": 2435.3272948452122,
+            "passes500mCheck": false
+          },
+          "btexCalibrated": {
+            "loss": 1.345075249671936,
+            "xEastM": -892.0210562186826,
+            "yNorthM": 59.59327871565074,
+            "horizontalErrorM": 894.0094650536846,
+            "passes500mCheck": false
+          }
+        },
+        "searchBounds": {
+          "xMinM": -2071.799590460375,
+          "xMaxM": 5006.871614989779,
+          "yMinM": -4629.072732985076,
+          "yMaxM": 4413.354575294898
+        },
+        "boundaryViolationCount": 0,
+        "methodBoundary": "2-D horizontal grid search with known BTEX source rate; BTEX-calibrated mode uses the in-sample residual calibrator and must not be read as independent chemical-park localization validation."
+      },
+      {
+        "releaseId": "btex_morning_2017_02_14",
+        "rows": 14,
+        "knownSource": {
+          "xEastM": 0.0,
+          "yNorthM": 0.0
+        },
+        "estimates": {
+          "deepSurrogateOnly": {
+            "loss": 7.591038703918457,
+            "xEastM": 3043.681930690645,
+            "yNorthM": 428.8418591195086,
+            "horizontalErrorM": 3073.744464874367,
+            "passes500mCheck": false
+          },
+          "btexCalibrated": {
+            "loss": 0.6322210431098938,
+            "xEastM": 2287.158342873919,
+            "yNorthM": -106.47215432098892,
+            "horizontalErrorM": 2289.635255891978,
+            "passes500mCheck": false
+          }
+        },
+        "searchBounds": {
+          "xMinM": -1495.4595962097073,
+          "xMaxM": 3043.681930690645,
+          "yMinM": -7600.868342487951,
+          "yMaxM": 2034.7838994410008
+        },
+        "boundaryViolationCount": 0,
+        "methodBoundary": "2-D horizontal grid search with known BTEX source rate; BTEX-calibrated mode uses the in-sample residual calibrator and must not be read as independent chemical-park localization validation."
+      }
+    ]
+  },
+  "truthBoundary": "Real BTEX SF6 concentrations and release masses are used. The calibrated layer is small-sample real-data evidence. BTEX source localization currently fails the 500 m check, so it is not proof of real-field source-tracing accuracy and not proof that the project has chemical-park CO/NH3/CH4/O2 field telemetry training data."
+}

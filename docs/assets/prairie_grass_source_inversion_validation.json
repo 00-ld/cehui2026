@@ -1,0 +1,1898 @@
+{
+  "dataset": "Prairie Grass D6589 real field arc observations",
+  "source": "HARMO classic dispersion datasets / ASTM D6589 archive",
+  "processedDataPath": "E:\\Migrated_From_C\\Users\\colorful\\Desktop\\localhost\\datasets\\processed\\prairie_grass\\prairie_grass_arc_observations.csv",
+  "outputPath": "E:\\Migrated_From_C\\Users\\colorful\\Desktop\\localhost\\output\\prairie_grass_source_inversion_validation.json",
+  "truth": {
+    "knownSource": {
+      "xM": 0.0,
+      "yM": 0.0
+    },
+    "coordinateFrame": "Design2 wind-aligned local meters"
+  },
+  "method": {
+    "forwardModel": "algorithm.inversion.forward_model.ForwardModel",
+    "runtime": "physics-informed PyTorch deep surrogate plus physical anchor",
+    "search": "bounded deterministic grid with analytic scale fit per candidate",
+    "gridStepM": 5.0,
+    "xBoundsM": [
+      -100.0,
+      100.0
+    ],
+    "yBoundsM": [
+      -150.0,
+      150.0
+    ],
+    "boundaryViolationCount": 0,
+    "filters": {
+      "positiveCOverQOnly": true,
+      "distanceRangeM": [
+        50.0,
+        800.0
+      ],
+      "maxAbsCrosswindM": 300.0,
+      "minRowsPerExperiment": 25
+    }
+  },
+  "summary": {
+    "experimentsEvaluated": 68,
+    "rawRowsAvailable": 8172,
+    "candidateSourceCount": 2501,
+    "medianSourceErrorM": 45.0,
+    "p75SourceErrorM": 45.277,
+    "p90SourceErrorM": 46.098,
+    "maxSourceErrorM": 100.499,
+    "passRateWithin50m": 0.941176,
+    "passRateWithin80m": 0.955882,
+    "boundaryHitCount": 2,
+    "boundaryHitRate": 0.029412,
+    "meanFac2": 0.304708,
+    "medianFac2": 0.286797
+  },
+  "acceptance": {
+    "thresholds": {
+      "minExperiments": 50,
+      "medianSourceErrorM": 50.0,
+      "p90SourceErrorM": 80.0,
+      "maxSourceErrorM": 120.0,
+      "minPassRateWithin80m": 0.9,
+      "maxBoundaryHitRate": 0.05,
+      "minMeanFac2ForConcentrationShape": 0.5
+    },
+    "sourceLocalizationPassed": true,
+    "concentrationShapePassed": false,
+    "decision": "limited_pass_location_only",
+    "processExitRule": "exit 1 only when source localization fails; limited location-only passes remain exit 0 but must not be described as full concentration validation"
+  },
+  "validation": {
+    "experiments": [
+      {
+        "experimentId": 1,
+        "date": "07/03/56",
+        "sampleTime": "1100-1110",
+        "rows": 219,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -50.0,
+          "yM": 0.0,
+          "scaleQ": 0.842326
+        },
+        "sourceLocationErrorM": 50.0,
+        "metrics": {
+          "logRmse": 0.196293,
+          "rmseCOverQ": 0.309842,
+          "nmse": 1.157366,
+          "fac2": 0.39726
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 2,
+        "date": "07/03/56",
+        "sampleTime": "1500-1510",
+        "rows": 185,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -5.0,
+          "yM": 0.0,
+          "scaleQ": 0.868725
+        },
+        "sourceLocationErrorM": 5.0,
+        "metrics": {
+          "logRmse": 0.201743,
+          "rmseCOverQ": 0.332785,
+          "nmse": 0.857314,
+          "fac2": 0.324324
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 3,
+        "date": "07/05/56",
+        "sampleTime": "2200-2210",
+        "rows": 239,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -100.0,
+          "yM": 10.0,
+          "scaleQ": 1.159834
+        },
+        "sourceLocationErrorM": 100.499,
+        "metrics": {
+          "logRmse": 0.254855,
+          "rmseCOverQ": 0.556336,
+          "nmse": 2.255665,
+          "fac2": 0.313808
+        },
+        "bestAtSearchBoundary": true
+      },
+      {
+        "experimentId": 4,
+        "date": "07/06/56",
+        "sampleTime": "0100-0110",
+        "rows": 287,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 25.0,
+          "yM": 5.0,
+          "scaleQ": 2.052874
+        },
+        "sourceLocationErrorM": 25.495,
+        "metrics": {
+          "logRmse": 0.238912,
+          "rmseCOverQ": 0.62967,
+          "nmse": 0.906867,
+          "fac2": 0.28223
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 5,
+        "date": "07/06/56",
+        "sampleTime": "1400-1410",
+        "rows": 138,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 35.0,
+          "yM": 0.0,
+          "scaleQ": 0.558935
+        },
+        "sourceLocationErrorM": 35.0,
+        "metrics": {
+          "logRmse": 0.145513,
+          "rmseCOverQ": 0.236204,
+          "nmse": 0.637909,
+          "fac2": 0.289855
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 6,
+        "date": "07/06/56",
+        "sampleTime": "1700-1710",
+        "rows": 109,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.613384
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.186708,
+          "rmseCOverQ": 0.317294,
+          "nmse": 0.649631,
+          "fac2": 0.238532
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 7,
+        "date": "07/10/56",
+        "sampleTime": "1400-1410",
+        "rows": 256,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -100.0,
+          "yM": 0.0,
+          "scaleQ": 0.509844
+        },
+        "sourceLocationErrorM": 100.0,
+        "metrics": {
+          "logRmse": 0.12879,
+          "rmseCOverQ": 0.17187,
+          "nmse": 1.386104,
+          "fac2": 0.285156
+        },
+        "bestAtSearchBoundary": true
+      },
+      {
+        "experimentId": 8,
+        "date": "07/10/56",
+        "sampleTime": "1700-1710",
+        "rows": 139,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.77214
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.209542,
+          "rmseCOverQ": 0.426171,
+          "nmse": 1.185945,
+          "fac2": 0.201439
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 9,
+        "date": "07/11/56",
+        "sampleTime": "1000-1010",
+        "rows": 151,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 35.0,
+          "yM": 0.0,
+          "scaleQ": 0.50165
+        },
+        "sourceLocationErrorM": 35.0,
+        "metrics": {
+          "logRmse": 0.105822,
+          "rmseCOverQ": 0.16382,
+          "nmse": 0.431055,
+          "fac2": 0.437086
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 10,
+        "date": "07/11/56",
+        "sampleTime": "1200-1210",
+        "rows": 154,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 25.0,
+          "yM": 0.0,
+          "scaleQ": 0.521928
+        },
+        "sourceLocationErrorM": 25.0,
+        "metrics": {
+          "logRmse": 0.131897,
+          "rmseCOverQ": 0.194759,
+          "nmse": 0.553184,
+          "fac2": 0.37013
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 11,
+        "date": "07/14/56",
+        "sampleTime": "0800-0810",
+        "rows": 97,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.541941
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.20934,
+          "rmseCOverQ": 0.357727,
+          "nmse": 0.883691,
+          "fac2": 0.216495
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 12,
+        "date": "07/14/56",
+        "sampleTime": "1000-1010",
+        "rows": 105,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.450966
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.126609,
+          "rmseCOverQ": 0.203185,
+          "nmse": 0.425771,
+          "fac2": 0.285714
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 13,
+        "date": "07/22/56",
+        "sampleTime": "2000-2010",
+        "rows": 99,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 95.0,
+          "yM": 0.0,
+          "scaleQ": 1.934855
+        },
+        "sourceLocationErrorM": 95.0,
+        "metrics": {
+          "logRmse": 0.435391,
+          "rmseCOverQ": 1.127193,
+          "nmse": 1.366104,
+          "fac2": 0.363636
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 14,
+        "date": "07/22/56",
+        "sampleTime": "2200-2210",
+        "rows": 150,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": -5.0,
+          "scaleQ": 2.647563
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.596493,
+          "rmseCOverQ": 2.376398,
+          "nmse": 3.211854,
+          "fac2": 0.213333
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 15,
+        "date": "07/23/56",
+        "sampleTime": "0800-0810",
+        "rows": 135,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.917449
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.205845,
+          "rmseCOverQ": 0.400489,
+          "nmse": 0.649527,
+          "fac2": 0.281481
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 16,
+        "date": "07/23/56",
+        "sampleTime": "1000-1010",
+        "rows": 158,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 10.0,
+          "yM": 0.0,
+          "scaleQ": 0.549589
+        },
+        "sourceLocationErrorM": 10.0,
+        "metrics": {
+          "logRmse": 0.166929,
+          "rmseCOverQ": 0.259691,
+          "nmse": 0.948932,
+          "fac2": 0.386076
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 17,
+        "date": "07/23/56",
+        "sampleTime": "2000-2010",
+        "rows": 61,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": -5.0,
+          "scaleQ": 1.635071
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.632254,
+          "rmseCOverQ": 2.099962,
+          "nmse": 1.630381,
+          "fac2": 0.262295
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 18,
+        "date": "07/23/56",
+        "sampleTime": "2200-2210",
+        "rows": 68,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": -5.0,
+          "scaleQ": 1.635689
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.577195,
+          "rmseCOverQ": 1.889875,
+          "nmse": 1.507439,
+          "fac2": 0.279412
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 19,
+        "date": "07/25/56",
+        "sampleTime": "1100-1110",
+        "rows": 126,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 30.0,
+          "yM": 0.0,
+          "scaleQ": 0.552415
+        },
+        "sourceLocationErrorM": 30.0,
+        "metrics": {
+          "logRmse": 0.134847,
+          "rmseCOverQ": 0.199127,
+          "nmse": 0.38039,
+          "fac2": 0.333333
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 20,
+        "date": "07/25/56",
+        "sampleTime": "1300-1310",
+        "rows": 121,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 35.0,
+          "yM": 0.0,
+          "scaleQ": 0.444922
+        },
+        "sourceLocationErrorM": 35.0,
+        "metrics": {
+          "logRmse": 0.118527,
+          "rmseCOverQ": 0.171046,
+          "nmse": 0.407201,
+          "fac2": 0.280992
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 21,
+        "date": "07/25/56",
+        "sampleTime": "2200-2210",
+        "rows": 74,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.918061
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.389725,
+          "rmseCOverQ": 0.874742,
+          "nmse": 1.172615,
+          "fac2": 0.243243
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 22,
+        "date": "07/26/56",
+        "sampleTime": "0000-0010",
+        "rows": 69,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.707723
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.347368,
+          "rmseCOverQ": 0.70784,
+          "nmse": 1.168902,
+          "fac2": 0.202899
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 23,
+        "date": "07/29/56",
+        "sampleTime": "2100-2110",
+        "rows": 79,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.723399
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.293523,
+          "rmseCOverQ": 0.570141,
+          "nmse": 0.880154,
+          "fac2": 0.265823
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 24,
+        "date": "07/29/56",
+        "sampleTime": "2300-2310",
+        "rows": 78,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.70036
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.278807,
+          "rmseCOverQ": 0.510612,
+          "nmse": 0.718241,
+          "fac2": 0.307692
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 25,
+        "date": "08/01/56",
+        "sampleTime": "1300-1310",
+        "rows": 205,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -5.0,
+          "yM": 0.0,
+          "scaleQ": 0.776215
+        },
+        "sourceLocationErrorM": 5.0,
+        "metrics": {
+          "logRmse": 0.209941,
+          "rmseCOverQ": 0.387036,
+          "nmse": 1.750868,
+          "fac2": 0.302439
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 26,
+        "date": "08/02/56",
+        "sampleTime": "1200-1210",
+        "rows": 161,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 30.0,
+          "yM": 0.0,
+          "scaleQ": 0.448455
+        },
+        "sourceLocationErrorM": 30.0,
+        "metrics": {
+          "logRmse": 0.094725,
+          "rmseCOverQ": 0.14054,
+          "nmse": 0.413695,
+          "fac2": 0.515528
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 27,
+        "date": "08/02/56",
+        "sampleTime": "1400-1410",
+        "rows": 133,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 35.0,
+          "yM": 0.0,
+          "scaleQ": 0.541633
+        },
+        "sourceLocationErrorM": 35.0,
+        "metrics": {
+          "logRmse": 0.122635,
+          "rmseCOverQ": 0.193047,
+          "nmse": 0.403316,
+          "fac2": 0.338346
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 28,
+        "date": "08/03/56",
+        "sampleTime": "0000-0010",
+        "rows": 74,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 2.033822
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.531242,
+          "rmseCOverQ": 1.520553,
+          "nmse": 0.702351,
+          "fac2": 0.297297
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 29,
+        "date": "08/03/56",
+        "sampleTime": "0200-0210",
+        "rows": 132,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 1.294283
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.241322,
+          "rmseCOverQ": 0.520377,
+          "nmse": 0.504541,
+          "fac2": 0.386364
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 30,
+        "date": "08/03/56",
+        "sampleTime": "1300-1310",
+        "rows": 130,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 30.0,
+          "yM": 0.0,
+          "scaleQ": 0.510316
+        },
+        "sourceLocationErrorM": 30.0,
+        "metrics": {
+          "logRmse": 0.115796,
+          "rmseCOverQ": 0.182949,
+          "nmse": 0.377948,
+          "fac2": 0.461538
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 31,
+        "date": "08/03/56",
+        "sampleTime": "1500-1510",
+        "rows": 140,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 35.0,
+          "yM": 0.0,
+          "scaleQ": 0.473866
+        },
+        "sourceLocationErrorM": 35.0,
+        "metrics": {
+          "logRmse": 0.112388,
+          "rmseCOverQ": 0.173685,
+          "nmse": 0.461309,
+          "fac2": 0.435714
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 32,
+        "date": "08/06/56",
+        "sampleTime": "2000-2010",
+        "rows": 64,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 10.0,
+          "scaleQ": 2.644943
+        },
+        "sourceLocationErrorM": 46.098,
+        "metrics": {
+          "logRmse": 0.847389,
+          "rmseCOverQ": 4.244879,
+          "nmse": 2.648796,
+          "fac2": 0.25
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 33,
+        "date": "08/07/56",
+        "sampleTime": "1300-1310",
+        "rows": 116,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 35.0,
+          "yM": 0.0,
+          "scaleQ": 0.433495
+        },
+        "sourceLocationErrorM": 35.0,
+        "metrics": {
+          "logRmse": 0.130483,
+          "rmseCOverQ": 0.210489,
+          "nmse": 0.600013,
+          "fac2": 0.362069
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 34,
+        "date": "08/07/56",
+        "sampleTime": "1500-1510",
+        "rows": 99,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.430464
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.142159,
+          "rmseCOverQ": 0.215144,
+          "nmse": 0.497248,
+          "fac2": 0.242424
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 35,
+        "date": "08/11/56",
+        "sampleTime": "2130-2140",
+        "rows": 66,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 5.0,
+          "scaleQ": 3.179191
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.75017,
+          "rmseCOverQ": 3.44664,
+          "nmse": 1.239577,
+          "fac2": 0.333333
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 36,
+        "date": "08/11/56",
+        "sampleTime": "2330-2340",
+        "rows": 70,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 10.0,
+          "scaleQ": 2.997092
+        },
+        "sourceLocationErrorM": 46.098,
+        "metrics": {
+          "logRmse": 0.793273,
+          "rmseCOverQ": 4.463328,
+          "nmse": 2.872088,
+          "fac2": 0.214286
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 37,
+        "date": "08/12/56",
+        "sampleTime": "0300-0310",
+        "rows": 81,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.90416
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.35042,
+          "rmseCOverQ": 0.759676,
+          "nmse": 1.048131,
+          "fac2": 0.222222
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 38,
+        "date": "08/12/56",
+        "sampleTime": "0500-0510",
+        "rows": 63,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 1.208906
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.543477,
+          "rmseCOverQ": 1.3663,
+          "nmse": 1.293815,
+          "fac2": 0.222222
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 39,
+        "date": "08/13/56",
+        "sampleTime": "2230-2240",
+        "rows": 66,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 1.768805
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.600441,
+          "rmseCOverQ": 1.685989,
+          "nmse": 0.965428,
+          "fac2": 0.287879
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 40,
+        "date": "08/14/56",
+        "sampleTime": "0030-0040",
+        "rows": 95,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 1.584577
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.361728,
+          "rmseCOverQ": 0.869946,
+          "nmse": 0.539474,
+          "fac2": 0.378947
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 41,
+        "date": "08/14/56",
+        "sampleTime": "0300-0310",
+        "rows": 49,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 5.0,
+          "scaleQ": 1.412908
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.629303,
+          "rmseCOverQ": 2.069902,
+          "nmse": 1.761445,
+          "fac2": 0.326531
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 42,
+        "date": "08/14/56",
+        "sampleTime": "0500-0510",
+        "rows": 78,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.7784
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.315397,
+          "rmseCOverQ": 0.650962,
+          "nmse": 0.991949,
+          "fac2": 0.25641
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 43,
+        "date": "08/15/56",
+        "sampleTime": "1200-1210",
+        "rows": 171,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 30.0,
+          "yM": 0.0,
+          "scaleQ": 0.579178
+        },
+        "sourceLocationErrorM": 30.0,
+        "metrics": {
+          "logRmse": 0.130357,
+          "rmseCOverQ": 0.209497,
+          "nmse": 0.627415,
+          "fac2": 0.438596
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 44,
+        "date": "08/15/56",
+        "sampleTime": "1400-1410",
+        "rows": 177,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 30.0,
+          "yM": 0.0,
+          "scaleQ": 0.503028
+        },
+        "sourceLocationErrorM": 30.0,
+        "metrics": {
+          "logRmse": 0.113213,
+          "rmseCOverQ": 0.168073,
+          "nmse": 0.556629,
+          "fac2": 0.39548
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 45,
+        "date": "08/15/56",
+        "sampleTime": "1700-1710",
+        "rows": 103,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.738824
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.194568,
+          "rmseCOverQ": 0.334658,
+          "nmse": 0.427753,
+          "fac2": 0.271845
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 46,
+        "date": "08/15/56",
+        "sampleTime": "1845-1855",
+        "rows": 99,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.969067
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.308052,
+          "rmseCOverQ": 0.677068,
+          "nmse": 1.016441,
+          "fac2": 0.212121
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 47,
+        "date": "08/20/56",
+        "sampleTime": "1000-1010",
+        "rows": 148,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 30.0,
+          "yM": 0.0,
+          "scaleQ": 0.687222
+        },
+        "sourceLocationErrorM": 30.0,
+        "metrics": {
+          "logRmse": 0.165647,
+          "rmseCOverQ": 0.269565,
+          "nmse": 0.630649,
+          "fac2": 0.351351
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 48,
+        "date": "08/21/56",
+        "sampleTime": "0900-0910",
+        "rows": 105,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.394758
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.128167,
+          "rmseCOverQ": 0.20851,
+          "nmse": 0.603559,
+          "fac2": 0.257143
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 49,
+        "date": "08/21/56",
+        "sampleTime": "1100-1110",
+        "rows": 158,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 35.0,
+          "yM": 0.0,
+          "scaleQ": 0.508762
+        },
+        "sourceLocationErrorM": 35.0,
+        "metrics": {
+          "logRmse": 0.104934,
+          "rmseCOverQ": 0.158121,
+          "nmse": 0.42449,
+          "fac2": 0.405063
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 50,
+        "date": "08/21/56",
+        "sampleTime": "1400-1410",
+        "rows": 137,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 35.0,
+          "yM": 0.0,
+          "scaleQ": 0.538572
+        },
+        "sourceLocationErrorM": 35.0,
+        "metrics": {
+          "logRmse": 0.130015,
+          "rmseCOverQ": 0.209612,
+          "nmse": 0.541401,
+          "fac2": 0.291971
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 51,
+        "date": "08/21/56",
+        "sampleTime": "1530-1540",
+        "rows": 150,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 30.0,
+          "yM": 0.0,
+          "scaleQ": 0.544402
+        },
+        "sourceLocationErrorM": 30.0,
+        "metrics": {
+          "logRmse": 0.13054,
+          "rmseCOverQ": 0.21718,
+          "nmse": 0.633704,
+          "fac2": 0.426667
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 52,
+        "date": "08/24/56",
+        "sampleTime": "1117-1127",
+        "rows": 178,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -15.0,
+          "yM": 0.0,
+          "scaleQ": 0.542
+        },
+        "sourceLocationErrorM": 15.0,
+        "metrics": {
+          "logRmse": 0.150745,
+          "rmseCOverQ": 0.230523,
+          "nmse": 0.997089,
+          "fac2": 0.398876
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 53,
+        "date": "08/24/56",
+        "sampleTime": "2000-2010",
+        "rows": 47,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 10.0,
+          "scaleQ": 2.772639
+        },
+        "sourceLocationErrorM": 46.098,
+        "metrics": {
+          "logRmse": 0.89025,
+          "rmseCOverQ": 4.686179,
+          "nmse": 2.374841,
+          "fac2": 0.319149
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 54,
+        "date": "08/24/56",
+        "sampleTime": "2200-2210",
+        "rows": 62,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 5.0,
+          "scaleQ": 1.275839
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.550303,
+          "rmseCOverQ": 1.660896,
+          "nmse": 1.821947,
+          "fac2": 0.241935
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 55,
+        "date": "08/25/56",
+        "sampleTime": "0100-0110",
+        "rows": 73,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.819733
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.370566,
+          "rmseCOverQ": 0.741117,
+          "nmse": 1.023649,
+          "fac2": 0.273973
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 56,
+        "date": "08/25/56",
+        "sampleTime": "0300-0310",
+        "rows": 73,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 5.0,
+          "scaleQ": 1.030389
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.42255,
+          "rmseCOverQ": 1.091181,
+          "nmse": 1.481666,
+          "fac2": 0.219178
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 57,
+        "date": "08/25/56",
+        "sampleTime": "1730-1740",
+        "rows": 118,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.57768
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.155779,
+          "rmseCOverQ": 0.268517,
+          "nmse": 0.587282,
+          "fac2": 0.220339
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 58,
+        "date": "08/25/56",
+        "sampleTime": "1930-1940",
+        "rows": 42,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 10.0,
+          "scaleQ": 3.260348
+        },
+        "sourceLocationErrorM": 46.098,
+        "metrics": {
+          "logRmse": 1.004284,
+          "rmseCOverQ": 5.772576,
+          "nmse": 2.226272,
+          "fac2": 0.261905
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 59,
+        "date": "08/25/56",
+        "sampleTime": "2230-2240",
+        "rows": 47,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 35.0,
+          "yM": 10.0,
+          "scaleQ": 2.503011
+        },
+        "sourceLocationErrorM": 36.401,
+        "metrics": {
+          "logRmse": 0.932128,
+          "rmseCOverQ": 4.599404,
+          "nmse": 2.615374,
+          "fac2": 0.212766
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 60,
+        "date": "08/26/56",
+        "sampleTime": "0030-0040",
+        "rows": 66,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 5.0,
+          "scaleQ": 0.947212
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.507396,
+          "rmseCOverQ": 1.363813,
+          "nmse": 2.244494,
+          "fac2": 0.227273
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 61,
+        "date": "08/27/56",
+        "sampleTime": "1100-1110",
+        "rows": 157,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 30.0,
+          "yM": 0.0,
+          "scaleQ": 0.433734
+        },
+        "sourceLocationErrorM": 30.0,
+        "metrics": {
+          "logRmse": 0.086038,
+          "rmseCOverQ": 0.128378,
+          "nmse": 0.360412,
+          "fac2": 0.471338
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 62,
+        "date": "08/27/56",
+        "sampleTime": "1400-1410",
+        "rows": 127,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 0.693775
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.181117,
+          "rmseCOverQ": 0.325572,
+          "nmse": 0.708525,
+          "fac2": 0.212598
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 65,
+        "date": "08/29/56",
+        "sampleTime": "1930-1940",
+        "rows": 59,
+        "releaseHeightM": 1.5,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 5.0,
+          "scaleQ": 1.123846
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.492366,
+          "rmseCOverQ": 1.367973,
+          "nmse": 1.687417,
+          "fac2": 0.254237
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 66,
+        "date": "08/29/56",
+        "sampleTime": "2130-2140",
+        "rows": 94,
+        "releaseHeightM": 1.5,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 1.763755
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.404201,
+          "rmseCOverQ": 1.00829,
+          "nmse": 0.678687,
+          "fac2": 0.319149
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 67,
+        "date": "08/30/56",
+        "sampleTime": "0030-0040",
+        "rows": 69,
+        "releaseHeightM": 1.5,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 0.0,
+          "scaleQ": 1.103523
+        },
+        "sourceLocationErrorM": 45.0,
+        "metrics": {
+          "logRmse": 0.449085,
+          "rmseCOverQ": 1.036051,
+          "nmse": 1.121933,
+          "fac2": 0.275362
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 68,
+        "date": "08/30/56",
+        "sampleTime": "0230-0240",
+        "rows": 73,
+        "releaseHeightM": 1.5,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 5.0,
+          "scaleQ": 2.255279
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.627512,
+          "rmseCOverQ": 2.270941,
+          "nmse": 1.505139,
+          "fac2": 0.315068
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 70,
+        "date": "08/07/56",
+        "sampleTime": "2303-2313",
+        "rows": 67,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 5.0,
+          "scaleQ": 1.316776
+        },
+        "sourceLocationErrorM": 45.277,
+        "metrics": {
+          "logRmse": 0.533648,
+          "rmseCOverQ": 1.60859,
+          "nmse": 1.608951,
+          "fac2": 0.238806
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 71,
+        "date": "08/20/56",
+        "sampleTime": "1233-1243",
+        "rows": 205,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -60.0,
+          "yM": 5.0,
+          "scaleQ": 0.496889
+        },
+        "sourceLocationErrorM": 60.208,
+        "metrics": {
+          "logRmse": 0.138289,
+          "rmseCOverQ": 0.195266,
+          "nmse": 1.153358,
+          "fac2": 0.312195
+        },
+        "bestAtSearchBoundary": false
+      }
+    ],
+    "worstBySourceError": [
+      {
+        "experimentId": 3,
+        "date": "07/05/56",
+        "sampleTime": "2200-2210",
+        "rows": 239,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -100.0,
+          "yM": 10.0,
+          "scaleQ": 1.159834
+        },
+        "sourceLocationErrorM": 100.499,
+        "metrics": {
+          "logRmse": 0.254855,
+          "rmseCOverQ": 0.556336,
+          "nmse": 2.255665,
+          "fac2": 0.313808
+        },
+        "bestAtSearchBoundary": true
+      },
+      {
+        "experimentId": 7,
+        "date": "07/10/56",
+        "sampleTime": "1400-1410",
+        "rows": 256,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -100.0,
+          "yM": 0.0,
+          "scaleQ": 0.509844
+        },
+        "sourceLocationErrorM": 100.0,
+        "metrics": {
+          "logRmse": 0.12879,
+          "rmseCOverQ": 0.17187,
+          "nmse": 1.386104,
+          "fac2": 0.285156
+        },
+        "bestAtSearchBoundary": true
+      },
+      {
+        "experimentId": 13,
+        "date": "07/22/56",
+        "sampleTime": "2000-2010",
+        "rows": 99,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 95.0,
+          "yM": 0.0,
+          "scaleQ": 1.934855
+        },
+        "sourceLocationErrorM": 95.0,
+        "metrics": {
+          "logRmse": 0.435391,
+          "rmseCOverQ": 1.127193,
+          "nmse": 1.366104,
+          "fac2": 0.363636
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 71,
+        "date": "08/20/56",
+        "sampleTime": "1233-1243",
+        "rows": 205,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -60.0,
+          "yM": 5.0,
+          "scaleQ": 0.496889
+        },
+        "sourceLocationErrorM": 60.208,
+        "metrics": {
+          "logRmse": 0.138289,
+          "rmseCOverQ": 0.195266,
+          "nmse": 1.153358,
+          "fac2": 0.312195
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 1,
+        "date": "07/03/56",
+        "sampleTime": "1100-1110",
+        "rows": 219,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": -50.0,
+          "yM": 0.0,
+          "scaleQ": 0.842326
+        },
+        "sourceLocationErrorM": 50.0,
+        "metrics": {
+          "logRmse": 0.196293,
+          "rmseCOverQ": 0.309842,
+          "nmse": 1.157366,
+          "fac2": 0.39726
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 32,
+        "date": "08/06/56",
+        "sampleTime": "2000-2010",
+        "rows": 64,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 10.0,
+          "scaleQ": 2.644943
+        },
+        "sourceLocationErrorM": 46.098,
+        "metrics": {
+          "logRmse": 0.847389,
+          "rmseCOverQ": 4.244879,
+          "nmse": 2.648796,
+          "fac2": 0.25
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 36,
+        "date": "08/11/56",
+        "sampleTime": "2330-2340",
+        "rows": 70,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 10.0,
+          "scaleQ": 2.997092
+        },
+        "sourceLocationErrorM": 46.098,
+        "metrics": {
+          "logRmse": 0.793273,
+          "rmseCOverQ": 4.463328,
+          "nmse": 2.872088,
+          "fac2": 0.214286
+        },
+        "bestAtSearchBoundary": false
+      },
+      {
+        "experimentId": 53,
+        "date": "08/24/56",
+        "sampleTime": "2000-2010",
+        "rows": 47,
+        "releaseHeightM": 0.46,
+        "knownSource": {
+          "xM": 0.0,
+          "yM": 0.0
+        },
+        "estimatedSource": {
+          "xM": 45.0,
+          "yM": 10.0,
+          "scaleQ": 2.772639
+        },
+        "sourceLocationErrorM": 46.098,
+        "metrics": {
+          "logRmse": 0.89025,
+          "rmseCOverQ": 4.686179,
+          "nmse": 2.374841,
+          "fac2": 0.319149
+        },
+        "bestAtSearchBoundary": false
+      }
+    ]
+  },
+  "truthBoundary": "This uses real Prairie Grass field arc concentrations and known source geometry. It validates bounded source localization in wind-aligned coordinates, not complete chemical-park telemetry training, accident-scale hazardous gas release physics, or independent absolute concentration reconstruction."
+}
